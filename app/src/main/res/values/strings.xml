@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShopEasy</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="logout">Logout</string>
+
+    <!-- Home -->
+    <string name="home">Home</string>
+    <string name="search_hint">Search products…</string>
+    <string name="categories">Categories</string>
+    <string name="products">Products</string>
+    <string name="no_products">No products found</string>
+
+    <!-- Cart -->
+    <string name="cart">Cart</string>
+    <string name="empty_cart">Your cart is empty</string>
+    <string name="checkout">Checkout</string>
+    <string name="total">Total</string>
+
+    <!-- Wishlist -->
+    <string name="wishlist">Wishlist</string>
+    <string name="empty_wishlist">Your wishlist is empty</string>
+
+    <!-- Orders -->
+    <string name="orders">My Orders</string>
+    <string name="no_orders">No orders yet</string>
+    <string name="place_order">Place Order</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="save">Save</string>
+    <string name="my_orders">My Orders</string>
+    <string name="my_wishlist">My Wishlist</string>
+
+    <!-- Seller -->
+    <string name="my_products">My Products</string>
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="no_products_listed">No products listed yet</string>
+    <string name="update_status">Update Status</string>
+</resources>

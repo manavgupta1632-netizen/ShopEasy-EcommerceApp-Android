@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_seller"
+    app:startDestination="@id/sellerDashboardFragment">
+
+    <fragment
+        android:id="@+id/sellerDashboardFragment"
+        android:name="com.example.ecommerceapp.ui.seller.SellerDashboardFragment"
+        android:label="My Products"
+        tools:layout="@layout/fragment_seller_dashboard">
+        <action
+            android:id="@+id/action_sellerDashboardFragment_to_addEditProductFragment"
+            app:destination="@id/addEditProductFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditProductFragment"
+        android:name="com.example.ecommerceapp.ui.seller.AddEditProductFragment"
+        android:label="Add / Edit Product"
+        tools:layout="@layout/fragment_add_edit_product">
+        <argument
+            android:name="productId"
+            app:argType="string"
+            android:defaultValue="@null"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sellerOrdersFragment"
+        android:name="com.example.ecommerceapp.ui.seller.SellerOrdersFragment"
+        android:label="Orders"
+        tools:layout="@layout/fragment_seller_orders" />
+
+    <fragment
+        android:id="@+id/sellerProfileFragment"
+        android:name="com.example.ecommerceapp.ui.seller.SellerProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_seller_profile" />
+
+</navigation>
